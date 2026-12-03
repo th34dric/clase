@@ -1,0 +1,277 @@
+=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2026.11.23 09:30:20 =~=~=~=~=~=~=~=~=~=~=~=
+login as: usuario
+usuario@127.0.0.2's password: 
+Linux usuario 6.12.107+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.107-1 (2026-08-29) x86_64
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+Last login: Thu Nov 19 12:39:28 2026 from 10.0.2.2
+usuario@usuario:~$ usuario@usuario:~$ domysql -h 127.0.0.1 -P 3306 -u usuario -pdocker start mysql
+mysql
+usuario@usuario:~$ docker start mysqlmysql -h 127.0.0.1 -P 3306 -u usuario -pdocker start mysqlmysql -h 127.0.0.1 -P 3306 -u usuario -p -p -p -p -p -p -p -po -po -pt -p -p -p -pr -po -po -pt -p -p
+Enter password: 
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MySQL connection id is 9
+Server version: 26.10.0 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+MySQL [(none)]> show databases;
++--------------------+
+| Database           |
++--------------------+
+| information_schema |
+| mysql              |
+| performance_schema |
+| prueba             |
+| sys                |
++--------------------+
+5 rows in set (0,014 sec)
+
+MySQL [(none)]> show collationharacter set;
++----------+---------------------------------+---------------------+--------+
+| Charset  | Description                     | Default collation   | Maxlen |
++----------+---------------------------------+---------------------+--------+
+| armscii8 | ARMSCII-8 Armenian              | armscii8_general_ci |      1 |
+| ascii    | US ASCII                        | ascii_general_ci    |      1 |
+| big5     | Big5 Traditional Chinese        | big5_chinese_ci     |      2 |
+| binary   | Binary pseudo charset           | binary              |      1 |
+| cp1250   | Windows Central European        | cp1250_general_ci   |      1 |
+| cp1251   | Windows Cyrillic                | cp1251_general_ci   |      1 |
+| cp1256   | Windows Arabic                  | cp1256_general_ci   |      1 |
+| cp1257   | Windows Baltic                  | cp1257_general_ci   |      1 |
+| cp850    | DOS West European               | cp850_general_ci    |      1 |
+| cp852    | DOS Central European            | cp852_general_ci    |      1 |
+| cp866    | DOS Russian                     | cp866_general_ci    |      1 |
+| cp932    | SJIS for Windows Japanese       | cp932_japanese_ci   |      2 |
+| dec8     | DEC West European               | dec8_swedish_ci     |      1 |
+| eucjpms  | UJIS for Windows Japanese       | eucjpms_japanese_ci |      3 |
+| euckr    | EUC-KR Korean                   | euckr_korean_ci     |      2 |
+| gb18030  | China National Standard GB18030 | gb18030_chinese_ci  |      4 |
+| gb2312   | GB2312 Simplified Chinese       | gb2312_chinese_ci   |      2 |
+| gbk      | GBK Simplified Chinese          | gbk_chinese_ci      |      2 |
+| geostd8  | GEOSTD8 Georgian                | geostd8_general_ci  |      1 |
+| greek    | ISO 8859-7 Greek                | greek_general_ci    |      1 |
+| hebrew   | ISO 8859-8 Hebrew               | hebrew_general_ci   |      1 |
+| hp8      | HP West European                | hp8_english_ci      |      1 |
+| keybcs2  | DOS Kamenicky Czech-Slovak      | keybcs2_general_ci  |      1 |
+| koi8r    | KOI8-R Relcom Russian           | koi8r_general_ci    |      1 |
+| koi8u    | KOI8-U Ukrainian                | koi8u_general_ci    |      1 |
+| latin1   | cp1252 West European            | latin1_swedish_ci   |      1 |
+| latin2   | ISO 8859-2 Central European     | latin2_general_ci   |      1 |
+| latin5   | ISO 8859-9 Turkish              | latin5_turkish_ci   |      1 |
+| latin7   | ISO 8859-13 Baltic              | latin7_general_ci   |      1 |
+| macce    | Mac Central European            | macce_general_ci    |      1 |
+| macroman | Mac West European               | macroman_general_ci |      1 |
+| sjis     | Shift-JIS Japanese              | sjis_japanese_ci    |      2 |
+| swe7     | 7bit Swedish                    | swe7_swedish_ci     |      1 |
+| tis620   | TIS620 Thai                     | tis620_thai_ci      |      1 |
+| ucs2     | UCS-2 Unicode                   | ucs2_general_ci     |      2 |
+| ujis     | EUC-JP Japanese                 | ujis_japanese_ci    |      3 |
+| utf16    | UTF-16 Unicode                  | utf16_general_ci    |      4 |
+| utf16le  | UTF-16LE Unicode                | utf16le_general_ci  |      4 |
+| utf32    | UTF-32 Unicode                  | utf32_general_ci    |      4 |
+| utf8mb3  | UTF-8 Unicode                   | utf8mb3_general_ci  |      3 |
+| utf8mb4  | UTF-8 Unicode                   | utf8mb4_0900_ai_ci  |      4 |
++----------+---------------------------------+---------------------+--------+
+41 rows in set (0,004 sec)
+
+MySQL [(none)]> SELECT @@character-_set_database, @@collation_database;
++--------------------------+----------------------+
+| @@character_set_database | @@collation_database |
++--------------------------+----------------------+
+| utf8mb4                  | utf8mb4_0900_ai_ci   |
++--------------------------+----------------------+
+1 row in set (0,001 sec)
+
+MySQL [(none)]> user CREATE DATABASE nombre_base_datos CHARACTER SET ufttf8 COLLATE utf8 general_ci; g
+_g 
+                h o l a 
+Query OK, 1 row affected, 2 warnings (0,008 sec)
+
+MySQL [(none)]> show dtaaratabases;
++--------------------+
+| Database           |
++--------------------+
+| hola               |
+| information_schema |
+| mysql              |
+| performance_schema |
+| prueba             |
+| sys                |
++--------------------+
+6 rows in set (0,001 sec)
+
+MySQL [(none)]> shiwow tabeles;use hola;
+Database changed
+MySQL [hola]> select 4+3;MySQL [hola]> select 4+3use hola;show databases;CREATE DATABASE hola CHARACTER SET utf8 COLLATE utf8_general_ci;SELECT @@character_set_database, @@collation_database;
++--------------------------+----------------------+
+| @@character_set_database | @@collation_database |
++--------------------------+----------------------+
+| utf8mb3                  | utf8mb3_general_ci   |
++--------------------------+----------------------+
+1 row in set (0,001 sec)
+
+MySQL [hola]> CREATE TABLE t ()CREATE TABLE t (c CHAR(3) CHARACTER SET latin1);
+Query OK, 0 rows affected (0,021 sec)
+
+MySQL [hola]> show tables;
++----------------+
+| Tables_in_hola |
++----------------+
+| t              |
++----------------+
+1 row in set (0,001 sec)
+
+MySQL [hola]> INSERT INTO t (c) VALUES('AAA'),('bbb'),('aaa'),('BBB');
+Query OK, 4 rows affected (0,011 sec)
+Records: 4  Duplicates: 0  Warnings: 0
+
+MySQL [hola]> SELECT c FROM t;
++------+
+| c    |
++------+
+| AAA  |
+| bbb  |
+| aaa  |
+| BBB  |
++------+
+4 rows in set (0,001 sec)
+
+MySQL [hola]> create database pepe;
+Query OK, 1 row affected (0,009 sec)
+
+MySQL [hola]> showdatabases ddatabases;
++--------------------+
+| Database           |
++--------------------+
+| hola               |
+| information_schema |
+| mysql              |
+| pepe               |
+| performance_schema |
+| prueba             |
+| sys                |
++--------------------+
+7 rows in set (0,001 sec)
+
+MySQL [hola]> drop database pepe;
+Query OK, 0 rows affected (0,024 sec)
+
+MySQL [hola]> drop database pepe;show databases;
++--------------------+
+| Database           |
++--------------------+
+| hola               |
+| information_schema |
+| mysql              |
+| performance_schema |
+| prueba             |
+| sys                |
++--------------------+
+6 rows in set (0,001 sec)
+
+MySQL [hola]> show databases;drop database pepe;show databases;create database pepe;
+Query OK, 1 row affected (0,007 sec)
+
+MySQL [hola]> use pepe;
+Database changed
+MySQL [pepe]> use pepe;create databashow databases;drop database pepe;show databases;create database pepe;SELECT c FROM t;INSERT INTO t (c) VALUES('AAA'),('bbb'),('aaa'),('BBB');show tables;CREATE TABLE t (c CHAR(3) CHARACTER SET latin1););););););););););););););););););););););
+Query OK, 0 rows affected (0,020 sec)
+
+MySQL [pepe]> CREATE TABLE t (c CHAR(3));use pepe;create databashow databases;drop database pepe;show databases;create database pepe;SELECT c FROM t;INSERT INTO t (c) VALUES('AAA'),('bbb'),('aaa'),('BBB');
+Query OK, 4 rows affected (0,007 sec)
+Records: 4  Duplicates: 0  Warnings: 0
+
+MySQL [pepe]> ALTER pepealter database pepe reaREASD ONÑYLY = 1;
+Query OK, 1 row affected (0,007 sec)
+
+MySQL [pepe]> alter database pepe READ ONLY = 1;INSERT INTO t (c) VALUES('AAA'),('bbb'),('aaa'),('BBB');CREATE TABLE t (c CHAR(3)); s 
+ERROR 3989 (HY000): Schema 'pepe' is in read only mode.
+MySQL [pepe]> CREATE TABLE s (c CHAR(3));alter database pepe READ ONLY = 1;show tables;
++----------------+
+| Tables_in_pepe |
++----------------+
+| t              |
++----------------+
+1 row in set (0,001 sec)
+
+MySQL [pepe]> show tables;CREATE TABLE s (c CHAR(3));alter database pepe READ ONLY = 1;;0;
+Query OK, 1 row affected (0,006 sec)
+
+MySQL [pepe]> alter database pepe READ ONLY = 0;show tables;CREATE TABLE s (c CHAR(3));
+Query OK, 0 rows affected (0,017 sec)
+
+MySQL [pepe]> CREATE TABLE s (c CHAR(3));alter database pepe READ ONLY = 0;show tables;
++----------------+
+| Tables_in_pepe |
++----------------+
+| s              |
+| t              |
++----------------+
+2 rows in set (0,001 sec)
+
+MySQL [pepe]> create table alumno (id int , CREATE DATABAESE proveedores CHARSET uft8mb4,;
+ERROR 1115 (42000): Unknown character set: 'uft8mb4'
+MySQL [pepe]> useCREATE DATABASE proveedores CHARSET uft8mb4;show tables;CREATE TABLE s (c CHAR(3));alter database pepe READ ONLY = 0;show tables;CREATE TABLE s (c CHAR(3));alter database pepe READ ONLY = 1;INSERT INTO t (c) VALUES('AAA'),('bbb'),('aaa'),('BBB');CREATE TABLE t (c CHAR(3));use pepe;create databashow databases;drop database pepe;show databases;create database pepe;SELECT c FROM t;show character set;
++----------+---------------------------------+---------------------+--------+
+| Charset  | Description                     | Default collation   | Maxlen |
++----------+---------------------------------+---------------------+--------+
+| armscii8 | ARMSCII-8 Armenian              | armscii8_general_ci |      1 |
+| ascii    | US ASCII                        | ascii_general_ci    |      1 |
+| big5     | Big5 Traditional Chinese        | big5_chinese_ci     |      2 |
+| binary   | Binary pseudo charset           | binary              |      1 |
+| cp1250   | Windows Central European        | cp1250_general_ci   |      1 |
+| cp1251   | Windows Cyrillic                | cp1251_general_ci   |      1 |
+| cp1256   | Windows Arabic                  | cp1256_general_ci   |      1 |
+| cp1257   | Windows Baltic                  | cp1257_general_ci   |      1 |
+| cp850    | DOS West European               | cp850_general_ci    |      1 |
+| cp852    | DOS Central European            | cp852_general_ci    |      1 |
+| cp866    | DOS Russian                     | cp866_general_ci    |      1 |
+| cp932    | SJIS for Windows Japanese       | cp932_japanese_ci   |      2 |
+| dec8     | DEC West European               | dec8_swedish_ci     |      1 |
+| eucjpms  | UJIS for Windows Japanese       | eucjpms_japanese_ci |      3 |
+| euckr    | EUC-KR Korean                   | euckr_korean_ci     |      2 |
+| gb18030  | China National Standard GB18030 | gb18030_chinese_ci  |      4 |
+| gb2312   | GB2312 Simplified Chinese       | gb2312_chinese_ci   |      2 |
+| gbk      | GBK Simplified Chinese          | gbk_chinese_ci      |      2 |
+| geostd8  | GEOSTD8 Georgian                | geostd8_general_ci  |      1 |
+| greek    | ISO 8859-7 Greek                | greek_general_ci    |      1 |
+| hebrew   | ISO 8859-8 Hebrew               | hebrew_general_ci   |      1 |
+| hp8      | HP West European                | hp8_english_ci      |      1 |
+| keybcs2  | DOS Kamenicky Czech-Slovak      | keybcs2_general_ci  |      1 |
+| koi8r    | KOI8-R Relcom Russian           | koi8r_general_ci    |      1 |
+| koi8u    | KOI8-U Ukrainian                | koi8u_general_ci    |      1 |
+| latin1   | cp1252 West European            | latin1_swedish_ci   |      1 |
+| latin2   | ISO 8859-2 Central European     | latin2_general_ci   |      1 |
+| latin5   | ISO 8859-9 Turkish              | latin5_turkish_ci   |      1 |
+| latin7   | ISO 8859-13 Baltic              | latin7_general_ci   |      1 |
+| macce    | Mac Central European            | macce_general_ci    |      1 |
+| macroman | Mac West European               | macroman_general_ci |      1 |
+| sjis     | Shift-JIS Japanese              | sjis_japanese_ci    |      2 |
+| swe7     | 7bit Swedish                    | swe7_swedish_ci     |      1 |
+| tis620   | TIS620 Thai                     | tis620_thai_ci      |      1 |
+| ucs2     | UCS-2 Unicode                   | ucs2_general_ci     |      2 |
+| ujis     | EUC-JP Japanese                 | ujis_japanese_ci    |      3 |
+| utf16    | UTF-16 Unicode                  | utf16_general_ci    |      4 |
+| utf16le  | UTF-16LE Unicode                | utf16le_general_ci  |      4 |
+| utf32    | UTF-32 Unicode                  | utf32_general_ci    |      4 |
+| utf8mb3  | UTF-8 Unicode                   | utf8mb3_general_ci  |      3 |
+| utf8mb4  | UTF-8 Unicode                   | utf8mb4_0900_ai_ci  |      4 |
++----------+---------------------------------+---------------------+--------+
+41 rows in set (0,001 sec)
+
+MySQL [pepe]> show character set;CREATE DATABASE proveedores CHARSET uft8mb4;
+ERROR 1115 (42000): Unknown character set: 'uft8mb4'
+MySQL [pepe]> CREATE DATABASE proveedores CHARSET uft8mb4;;;;;;;;;;;;;;;;;
+Query OK, 1 row affected (0,009 sec)
+
+MySQL [pepe]> use proveedores;
+Database changed
+MySQL [proveedores]> id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY, NOMnombre VARCHAR(100) NOT NULL );e

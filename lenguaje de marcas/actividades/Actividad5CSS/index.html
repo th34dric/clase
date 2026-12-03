@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Práctica CSS - Selectores</title>
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Catálogo RetroGame</h1>
+      <p>Práctica de Clases, IDs, Pseudoclases y Pseudoelementos</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>Instrucciones de la actividad</h2>
+        <p>
+          Modifica este documento añadiendo los elementos indicados y dales
+          estilo en <strong>estilos.css</strong>:
+        </p>
+
+        <ul>
+          <li>
+            Añade un contenedor principal (div o article) con el ID único
+            <code>ficha-destacada</code>.
+          </li>
+          <li>
+            Incluye un título (h3) con el nombre de un juego clásico y un
+            párrafo con su descripción.
+          </li>
+          <li>
+            Crea una lista de 4 características técnicas con la clase
+            <code>dato-tecnico</code> en cada ítem.
+          </li>
+          <li>
+            Añade un enlace o botón de compra con la clase
+            <code>btn-comprar</code>.
+          </li>
+          <li>
+            Añade un campo de texto (input) para el nick del usuario y un
+            checkbox de condiciones.
+          </li>
+        </ul>
+      </section>
+
+      <!-- ZONA DE TRABAJO DEL ALUMNO: Añade aquí tu estructura HTML -->
+      
+      <article id="ficha-destacada">
+        <h3>Deadlock</h3>
+        <p>
+          Deadlock es un videojuego multijugador desarrollado por Valve que
+          combina shooter de héroes en tercera persona y MOBA. Se juega en
+          equipos de 6 contra 6 en PC con el motor Source 2 y una ambientación
+          de fantasía urbana y steampunk inspirada en una Nueva York alternativa
+          de mediados del siglo XX.
+        </p>
+
+      <ul>
+        <li class="dato-tecnico">Año: 2023</li>
+        <li class="dato-tecnico">Plataforma: Microsoft Windows, PC</li>
+        <li class="dato-tecnico">Genero: Shooter en tercera persona, MOBA</li>
+        <li class="dato-tecnico">Estado: Beta</li>
+      </ul>
+
+      <button class="btn-comprar">
+        <a
+          href="https://store.steampowered.com/app/1422450/Deadlock/"
+          target="_blank"
+          >Reservar ahora
+        </a>
+      </button>
+
+      <input type="text"><label> Introduce el nick</label>
+      <input type="checkbox"><label> Aceptar las condiciones</label>
+      
+      </article>
+    </main>
+  </body>
+</html>

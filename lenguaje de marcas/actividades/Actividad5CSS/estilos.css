@@ -1,0 +1,71 @@
+#ficha-destacada {
+    max-width: 400px;
+    border-style: solid;
+    border-radius: 20px;
+    padding: 15px;
+    background-color: bisque;
+}
+
+.dato-tecnico {
+    margin-bottom: 8px;
+    padding-left: 4px;
+    color: rgb(117, 117, 117);
+}
+
+.btn-comprar {
+    background-color: darkgoldenrod;
+    padding: 10px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.btn-comprar:hover {
+    background-color: rgb(238, 175, 15);
+}
+
+.btn-comprar:active {
+    transform: scale(0.95)
+}
+
+.dato-tecnico:first-child {
+    font-weight: bold;
+}
+
+.dato-tecnico:last-child {
+    background-color: chocolate;
+}
+
+input[type=text]:focus {
+    border-color: brown;
+    outline: none;
+}
+
+input[type=checkbox]:checked {
+    accent-color: aquamarine;
+}
+
+h3::before {
+    content: "🕹️ ";
+}
+
+.btn-comprar::after {
+    content: " [En Stock]";
+    font-size: smaller;
+    color: green;
+}
+
+#ficha-destacada p::first-letter {
+    font-size: 2em;
+    font-weight: bold;
+    color: aquamarine;
+}
+
+::selection {
+    color:yellow;
+    background: black;
+}
