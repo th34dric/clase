@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>TechDAM Noticias</title>
+    <link>http://localhost:8000/index.html</link>
+    <description>Actualidad sobre desarrollo de software, inteligencia artificial y ciberseguridad.</description>
+    <language>es-es</language>
+    <lastBuildDate>Tue, 24 Nov 2026 10:00:00 +0100</lastBuildDate>
+    <atom:link href="http://localhost:8000/rss.xml" rel="self" type="application/rss+xml" />
+    
+    <!-- ITEM 1 -->
+    <item>
+      <title>Los nuevos agentes autónomos de programación se integran en los entornos IDE locales</title>
+      <link>http://localhost:8000/index.html#noticia-3</link>
+      <guid isPermaLink="true">http://localhost:8000/index.html#noticia-3</guid>
+      <category>Inteligencia Artificial</category>
+      <pubDate>Tue, 24 Nov 2026 09:30:00 +0100</pubDate>
+      <description>Las últimas actualizaciones de los principales editores de código incorporan asistentes capaces de ejecutar pruebas unitarias, detectar vulnerabilidades y proponer refactorizaciones completas sin enviar el código fuente a servidores externos.</description>
+    </item>
+
+    <!-- ITEM 2 -->
+    <item>
+      <title>Publicados parches urgentes para frenar fallos críticos en servidores de aplicaciones Java</title>
+      <link>http://localhost:8000/index.html#noticia-2</link>
+      <guid isPermaLink="true">http://localhost:8000/index.html#noticia-2</guid>
+      <category>Ciberseguridad</category>
+      <pubDate>Fri, 20 Nov 2026 12:00:00 +0100</pubDate>
+      <description>Los equipos de respuesta ante incidentes recomiendan actualizar de inmediato los entornos de producción tras detectarse vulnerabilidades que permiten la ejecución remota de código mediante peticiones HTTP manipuladas.</description>
+    </item>
+
+    <!-- ITEM 3 -->
+    <item>
+      <title>El kernel Linux consolida el soporte nativo para controladores escritos en Rust</title>
+      <link>http://localhost:8000/index.html#noticia-1</link>
+      <guid isPermaLink="true">http://localhost:8000/index.html#noticia-1</guid>
+      <category>Sistemas Operativos</category>
+      <pubDate>Mon, 16 Nov 2026 11:15:00 +0100</pubDate>
+      <description>La nueva versión estable del núcleo amplía la infraestructura oficial para desarrollar módulos críticos de memoria segura en Rust, reduciendo drásticamente los fallos por desbordamiento de búfer en controladores de red y almacenamiento.</description>
+    </item>
+
+    <!-- ITEM 4 -->
+    <item>
+      <title>Los modelos de lenguaje locales reducen un 60% su consumo de memoria mediante cuantización de 4 bits</title>
+      <link>http://localhost:8000/index.html#noticia-4</link>
+      <guid isPermaLink="true">http://localhost:8000/index.html#noticia-4</guid>
+      <category>Inteligencia Artificial</category>
+      <pubDate>Tue, 24 Nov 2026 13:30:00 +0100</pubDate>
+      <description>Nuevas técnicas de compresión permiten ejecutar modelos avanzados de razonamiento directamente en ordenadores portátiles estándar sin necesidad de conexión a servidores en la nube ni tarjetas gráficas de gama alta.</description>
+    </item>
+
+  </channel>
+</rss>
